@@ -1,0 +1,5 @@
+parametro,valor,descripcion
+nota,10.5,Promedio mínimo aprobatorio
+asistencia,70,Porcentaje mínimo de asistencia
+entregas,70,Porcentaje mínimo de tareas entregadas
+caida,2,Caída de puntos entre las dos últimas notas que se considera negativa

@@ -1,0 +1,5 @@
+﻿archivo,linea,motivo
+notas.csv,74,"nota fuera del rango 0-20: U2023105,LP,PC3,9,0.20,25"
+notas.csv,75,"código de estudiante inexistente: U2023199,LP,PC1,4,0.20,14"
+notas.csv,76,"campos vacíos: U2023106,BD,PC3,9,0.20,"
+asistencias.csv,386,"'asistio' debe ser si/no: U2023107,LP,17,tal vez"

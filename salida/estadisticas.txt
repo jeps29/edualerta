@@ -1,0 +1,16 @@
+EDUALERTA - ESTADÍSTICAS DE LA SECCIÓN
+============================================================
+Umbrales usados: nota = 10.5, asistencia = 70, entregas = 70, caida = 2
+Registros evaluados (estudiante-curso): 24
+Promedio general: 12.47
+
+Por nivel de riesgo:
+  ALTO     4
+  MEDIO    8
+  BAJO    12
+
+Por curso (alto / medio / bajo):
+  BD   2 / 3 / 7
+  LP   2 / 5 / 5
+
+Registros descartados por validación: 4

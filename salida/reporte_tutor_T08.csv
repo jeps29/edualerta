@@ -1,0 +1,13 @@
+﻿nivel,codigo,estudiante,curso,promedio,asistencia_%,entregas_%,tendencia,causas,acciones_recomendadas
+ALTO,U2023108,Diego Paredes Lima,LP,8.86,50.00,20.00,-1.00,promedio bajo el mínimo; asistencia bajo el mínimo; tareas entregadas bajo el mínimo,Derivar a asesoría del curso; Citar a entrevista con el tutor; Acordar un plan de entregas con el docente
+ALTO,U2023112,Kevin Ccama Quispe,BD,9.71,68.75,80.00,+1.00,promedio bajo el mínimo; asistencia bajo el mínimo,Derivar a asesoría del curso; Citar a entrevista con el tutor
+MEDIO,U2023108,Diego Paredes Lima,BD,10.29,75.00,60.00,+0.00,promedio bajo el mínimo; tareas entregadas bajo el mínimo,Derivar a asesoría del curso; Acordar un plan de entregas con el docente
+MEDIO,U2023112,Kevin Ccama Quispe,LP,10.86,81.25,60.00,+1.00,tareas entregadas bajo el mínimo,Acordar un plan de entregas con el docente
+MEDIO,U2023109,Valeria Chávez Núñez,BD,12.86,87.50,80.00,-2.00,sus notas están bajando,Hacer seguimiento semanal de sus notas
+BAJO,U2023110,Andrés Salazar Vega,BD,12.00,81.25,100.00,+0.00,,
+BAJO,U2023110,Andrés Salazar Vega,LP,12.29,75.00,100.00,-1.00,,
+BAJO,U2023109,Valeria Chávez Núñez,LP,12.57,81.25,80.00,-1.00,,
+BAJO,U2023111,Camila Rojas Huanca,BD,14.57,93.75,100.00,-1.00,,
+BAJO,U2023111,Camila Rojas Huanca,LP,15.71,87.50,100.00,+0.00,,
+BAJO,U2023107,Lucía Vargas Soto,BD,16.43,93.75,100.00,+1.00,,
+BAJO,U2023107,Lucía Vargas Soto,LP,17.71,100.00,100.00,+0.00,,

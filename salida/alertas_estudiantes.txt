@@ -1,0 +1,97 @@
+EDUALERTA - ALERTAS PARA ESTUDIANTES
+============================================================
+
+Estudiante: Jorge Ramos Pari (U2023104) | Curso: BD
+  Nivel de riesgo: ALTO
+  Promedio: 7.86 | Asistencia: 56.25 % | Entregas: 40.00 % | Tendencia: -1.00
+  Causas: promedio bajo el mínimo, asistencia bajo el mínimo, tareas entregadas bajo el mínimo
+  Recomendaciones:
+    - Derivar a asesoría del curso
+    - Citar a entrevista con el tutor
+    - Acordar un plan de entregas con el docente
+
+Estudiante: Diego Paredes Lima (U2023108) | Curso: LP
+  Nivel de riesgo: ALTO
+  Promedio: 8.86 | Asistencia: 50.00 % | Entregas: 20.00 % | Tendencia: -1.00
+  Causas: promedio bajo el mínimo, asistencia bajo el mínimo, tareas entregadas bajo el mínimo
+  Recomendaciones:
+    - Derivar a asesoría del curso
+    - Citar a entrevista con el tutor
+    - Acordar un plan de entregas con el docente
+
+Estudiante: Kevin Ccama Quispe (U2023112) | Curso: BD
+  Nivel de riesgo: ALTO
+  Promedio: 9.71 | Asistencia: 68.75 % | Entregas: 80.00 % | Tendencia: +1.00
+  Causas: promedio bajo el mínimo, asistencia bajo el mínimo
+  Recomendaciones:
+    - Derivar a asesoría del curso
+    - Citar a entrevista con el tutor
+
+Estudiante: Ana Quispe Mamani (U2023101) | Curso: LP
+  Nivel de riesgo: ALTO
+  Promedio: 10.00 | Asistencia: 68.75 % | Entregas: 60.00 % | Tendencia: -2.00
+  Causas: promedio bajo el mínimo, asistencia bajo el mínimo, tareas entregadas bajo el mínimo, sus notas están bajando
+  Recomendaciones:
+    - Derivar a asesoría del curso
+    - Citar a entrevista con el tutor
+    - Acordar un plan de entregas con el docente
+    - Hacer seguimiento semanal de sus notas
+
+Estudiante: María Flores Cáceres (U2023103) | Curso: LP
+  Nivel de riesgo: MEDIO
+  Promedio: 9.57 | Asistencia: 87.50 % | Entregas: 80.00 % | Tendencia: +0.00
+  Causas: promedio bajo el mínimo
+  Recomendaciones:
+    - Derivar a asesoría del curso
+
+Estudiante: Diego Paredes Lima (U2023108) | Curso: BD
+  Nivel de riesgo: MEDIO
+  Promedio: 10.29 | Asistencia: 75.00 % | Entregas: 60.00 % | Tendencia: +0.00
+  Causas: promedio bajo el mínimo, tareas entregadas bajo el mínimo
+  Recomendaciones:
+    - Derivar a asesoría del curso
+    - Acordar un plan de entregas con el docente
+
+Estudiante: Jorge Ramos Pari (U2023104) | Curso: LP
+  Nivel de riesgo: MEDIO
+  Promedio: 10.86 | Asistencia: 62.50 % | Entregas: 40.00 % | Tendencia: -1.00
+  Causas: asistencia bajo el mínimo, tareas entregadas bajo el mínimo
+  Recomendaciones:
+    - Citar a entrevista con el tutor
+    - Acordar un plan de entregas con el docente
+
+Estudiante: Kevin Ccama Quispe (U2023112) | Curso: LP
+  Nivel de riesgo: MEDIO
+  Promedio: 10.86 | Asistencia: 81.25 % | Entregas: 60.00 % | Tendencia: +1.00
+  Causas: tareas entregadas bajo el mínimo
+  Recomendaciones:
+    - Acordar un plan de entregas con el docente
+
+Estudiante: Carlos Mendoza Ríos (U2023106) | Curso: LP
+  Nivel de riesgo: MEDIO
+  Promedio: 11.29 | Asistencia: 75.00 % | Entregas: 80.00 % | Tendencia: -3.00
+  Causas: sus notas están bajando
+  Recomendaciones:
+    - Hacer seguimiento semanal de sus notas
+
+Estudiante: Valeria Chávez Núñez (U2023109) | Curso: BD
+  Nivel de riesgo: MEDIO
+  Promedio: 12.86 | Asistencia: 87.50 % | Entregas: 80.00 % | Tendencia: -2.00
+  Causas: sus notas están bajando
+  Recomendaciones:
+    - Hacer seguimiento semanal de sus notas
+
+Estudiante: Ana Quispe Mamani (U2023101) | Curso: BD
+  Nivel de riesgo: MEDIO
+  Promedio: 13.86 | Asistencia: 93.75 % | Entregas: 100.00 % | Tendencia: -2.00
+  Causas: sus notas están bajando
+  Recomendaciones:
+    - Hacer seguimiento semanal de sus notas
+
+Estudiante: Luis Huamán Torres (U2023102) | Curso: LP
+  Nivel de riesgo: MEDIO
+  Promedio: 15.86 | Asistencia: 100.00 % | Entregas: 100.00 % | Tendencia: -2.00
+  Causas: sus notas están bajando
+  Recomendaciones:
+    - Hacer seguimiento semanal de sus notas
+

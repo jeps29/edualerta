@@ -1,0 +1,13 @@
+﻿nivel,codigo,estudiante,curso,promedio,asistencia_%,entregas_%,tendencia,causas,acciones_recomendadas
+ALTO,U2023104,Jorge Ramos Pari,BD,7.86,56.25,40.00,-1.00,promedio bajo el mínimo; asistencia bajo el mínimo; tareas entregadas bajo el mínimo,Derivar a asesoría del curso; Citar a entrevista con el tutor; Acordar un plan de entregas con el docente
+ALTO,U2023101,Ana Quispe Mamani,LP,10.00,68.75,60.00,-2.00,promedio bajo el mínimo; asistencia bajo el mínimo; tareas entregadas bajo el mínimo; sus notas están bajando,Derivar a asesoría del curso; Citar a entrevista con el tutor; Acordar un plan de entregas con el docente; Hacer seguimiento semanal de sus notas
+MEDIO,U2023103,María Flores Cáceres,LP,9.57,87.50,80.00,+0.00,promedio bajo el mínimo,Derivar a asesoría del curso
+MEDIO,U2023104,Jorge Ramos Pari,LP,10.86,62.50,40.00,-1.00,asistencia bajo el mínimo; tareas entregadas bajo el mínimo,Citar a entrevista con el tutor; Acordar un plan de entregas con el docente
+MEDIO,U2023106,Carlos Mendoza Ríos,LP,11.29,75.00,80.00,-3.00,sus notas están bajando,Hacer seguimiento semanal de sus notas
+MEDIO,U2023101,Ana Quispe Mamani,BD,13.86,93.75,100.00,-2.00,sus notas están bajando,Hacer seguimiento semanal de sus notas
+MEDIO,U2023102,Luis Huamán Torres,LP,15.86,100.00,100.00,-2.00,sus notas están bajando,Hacer seguimiento semanal de sus notas
+BAJO,U2023102,Luis Huamán Torres,BD,11.29,87.50,80.00,+0.00,,
+BAJO,U2023103,María Flores Cáceres,BD,12.43,93.75,100.00,+1.00,,
+BAJO,U2023106,Carlos Mendoza Ríos,BD,13.43,87.50,100.00,+1.00,,
+BAJO,U2023105,Rosa Condori Apaza,BD,13.71,93.75,100.00,+1.00,,
+BAJO,U2023105,Rosa Condori Apaza,LP,15.14,93.75,100.00,+2.00,,
